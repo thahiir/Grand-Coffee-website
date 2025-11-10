@@ -1,0 +1,313 @@
+body{
+    margin: 0;
+    background-image: url(assets/services-bg.png);
+    background-attachment: fixed;
+}
+nav{
+    background-color: rgb(59, 51, 51);
+    width: 100%;
+    height: 10%;
+}
+.navbar{
+    display: flex;
+    gap: 10px;
+
+}
+.logo{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.navtext{
+    display: flex;
+    text-align: right;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+ .navtext>ul{
+    display: flex;
+    gap: 30px;
+    text-align: right;
+    text-transform: uppercase;
+    font-weight: bolder;
+    padding-left: 400px;
+ }
+ .navtext>ul>a{
+    text-decoration: none;
+ }
+ .navtext :hover{
+    color: orangered;
+ }
+/* .learn_bt>button :hover{ */
+    /* background-color: orangered; */
+ /* } */
+ .btn button{
+    background-color: white;
+    border: 1px;
+
+ }
+section img{ 
+
+    background-position: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    
+    }
+.banner>img{
+    background-repeat: no-repeat;
+    width: 100;
+}
+.bannerimg{
+    background-image: url("assets/banner-bg.png");
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-top: 10px;
+}
+
+.about{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: justify;
+    gap:50px ;
+    width: 100%;
+    height: 50%;
+    background-color: white;
+}
+.abt_image{
+    display: flex;
+}
+.abt_text>button{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 50px;
+    margin-top: 20px;
+    font-size: larger;
+    border-radius: 200px;
+}
+.abt_text>button:hover{
+    background-color: orangered;
+    border: none;
+    cursor: pointer;
+}
+.imagegallery{
+    background-color: white;
+
+}
+.imageframe{
+    display: grid;
+    /* background-image: url("assets/img-1.png" );
+    background-image: url("assets/img-2.png"); */
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 300px 300px 300px;
+    gap: 30px ;
+    justify-items:stretch;
+    background-size: cover;
+    justify-content: center;
+    /* margin-top: 50px; */
+    margin-right: 80px;
+    width: 100%;
+    background-color: white;
+
+}
+/* .imageframe>img{
+    align-items: center;
+} */
+ .imageframe:hover{
+    cursor: pointer;
+    position: sticky;  
+ }
+ .frm_img:hover{
+    opacity: 0.5;
+
+ }
+ .icon {
+    display: grid;
+    gap: 30px;
+    font-size: 55px;
+    font-weight: bold;
+    justify-content: center;
+    padding-top: 120px;
+    opacity: 0.01;
+    color: black;
+
+ }
+ .icon:hover{
+    color: orangered;
+    opacity: 1;
+
+ }
+ .bt2{
+    text-align: center;
+    background-color: white;
+ }
+.bt2 button{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 50px;
+    text-transform: uppercase;
+    border-radius: 200px;
+    align-items: center;
+    border: none;
+    align-items: center;
+ }
+ .bt2 button:hover{
+    background-color: orangered;
+    align-items: center;
+    cursor: pointer;
+ }
+ .sty_image{
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background: fixed;
+ }
+ .text1{
+    text-align: center;
+    color: white;
+
+ }
+.text2{
+    color: white;
+    display: flex;
+    text-align: center;
+    border-radius: 10px;
+    justify-content: center;
+    gap: 5px;
+
+    
+}
+.text2_1{
+    background-color: rgba(255, 68, 0, 0.89);
+    margin: 40px;
+    border-radius: 5px;
+}
+.text2 :hover{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+.read button{
+    background-color: black;
+    color: white;
+    border: none;
+    width: 100px;
+    height: 30px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+}
+.read :hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+.txt{
+    background-color: white;
+    padding-bottom: 100px;
+}
+.txt1{
+    text-align: justify;
+    margin: 100px;
+}
+.txt2{
+    text-align: justify;
+    margin: 100px;
+}
+.txt_bt{
+    justify-content: center;
+    display: flex;
+    gap:10px
+}
+.txt_bt button{
+    width: 90px;
+    height: 30px;
+    border-radius: 100px;
+    border: none;
+    background-color: black;
+}
+.txt_bt :hover{
+    background-color: orangered;
+}
+.contact_map{
+    display: flex;
+    width: 100%;
+    height: 100%;
+
+}
+.Contact_1>input{
+    border-radius: 100px;
+    border: none;
+    gap: 2px;
+    width: 500px;
+    height: 30%;
+}
+.Contact_1>:nth-child(1){
+    margin-top:50px ;
+}
+.Contact_1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.Contact_1>textarea{
+    border-radius: 100px;
+    border: none;
+    gap: 2px;
+    width: 500px;
+    height: 30%;
+}
+.Contact_1>button{
+    border: none;
+    border-radius: 100px;
+    width: 20%;
+    height: 35%;
+    background-color: orangered;
+    color: white;
+}
+.Contact_1>button:hover{
+    background-color: white;
+    color: black;
+}
+.map{
+    width: 100%;
+    height: 520px;
+}
+.map>iframe{
+    width: 100%;
+    height: 100%;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+}
+.mainfoot{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(59, 51, 51);
+    color: rgba(255, 255, 255, 0.89);
+    padding-top: 15px;
+    
+}
+
+.menu p, .usefull_link p,  .contact_us p {
+    line-height: 4px;
+    cursor: pointer;
+
+}
+.menu p:hover, .usefull_link p:hover,  .contact_us p:hover {
+    color: orangered;
+}
+.learn_bt2 :hover{
+    background:orangered;
+
+
+}
+   
